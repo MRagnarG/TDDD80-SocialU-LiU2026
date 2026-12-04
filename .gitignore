@@ -1,0 +1,19 @@
+.venv
+docs
+__pycache__
+.pytest_cache
+.db
+uploads
+
+# Local-only secrets and environment overrides. Do not commit JWT keys.
+.env
+.env.local
+
+NOTEPAD
+# Flutter / Python build output
+build/
+.dart_tool/
+venv/
+*.db
+.coverage
+.env*
